@@ -97,7 +97,7 @@ I specialised in the data and dashboard side of the project:
 
 ![Moodle badges](moodle-badges.png)
 
-![Certificate design](certificate-design.png)
+![Certificate design](certificate-design.jpg)
 
 > **Note on Unity:** Unity was explored as a gamification tool in Phase 1 but could not be integrated with Moodle. Moodle's built-in gamification was adopted in Phase 2 instead.
 
