@@ -5,7 +5,7 @@
 ![Course tracking dashboard](tableau-course-tracking.png.jpg)
 ![Energy saving dashboard](tableau-energy-saving.png.jpg)
 ![Moodle badges](moodle-badges.png.png)
-![Certificate design](certificate-design.png.png)
+![Certificate design](certificate-design.jpg)
 
 ---
 
