@@ -2,10 +2,7 @@
 
 **MSc Group Project | Maynooth University | Business Analytics 2024-2025**
 
-![Course tracking dashboard](tableau-course-tracking.png.jpg)
-![Energy saving dashboard](tableau-energy-saving.png.jpg)
-![Moodle badges](moodle-badges.png.png)
-![Certificate design](certificate-design.jpg)
+![Course tracking dashboard](tableau-course-tracking.jpg)
 
 ---
 
@@ -74,6 +71,8 @@ I specialised in the data and dashboard side of the project:
 - **Course Tracking Dashboard** - tracks enrolments, completions, quiz scores, badges and certificates
 - **Energy Impact Dashboard** - kWh saved, cost savings (€) and CO2 emissions reduced
 
+![Energy saving dashboard](tableau-energy-saving.jpg)
+
 ---
 
 ## Moodle Course
@@ -95,6 +94,10 @@ I specialised in the data and dashboard side of the project:
 - Biodiversity Champion badge
 - Auto-generated completion certificate
 - Module-level progress checklists
+
+![Moodle badges](moodle-badges.png)
+
+![Certificate design](certificate-design.png)
 
 > **Note on Unity:** Unity was explored as a gamification tool in Phase 1 but could not be integrated with Moodle. Moodle's built-in gamification was adopted in Phase 2 instead.
 
@@ -146,4 +149,4 @@ The **Teaching Council** confirmed EcoTeach certificates can serve as evidence o
 
 Group project - MSc Business Analytics, Maynooth University (2024-2025)
 
-**Enitta Lisa Siby** | [LinkedIn] (https://www.linkedin.com/in/enitta-lisa-siby)
+**Enitta Lisa Siby** | [LinkedIn](https://www.linkedin.com/in/enitta-lisa-siby)
